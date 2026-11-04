@@ -34,7 +34,7 @@ The earlier Sites URL remains a separate owner-only review snapshot. `.openai/ho
 
 ## Validation
 
-`python3 scripts/check.py --public --output docs` validates all internal links and anchors, one H1 per page, image alt text, public indexing and canonical links, distinct identifiers and DOIs, complete Scholar source coverage, BibTeX record counts, and exclusion of the raw CV and private review page. Browser checks cover desktop/mobile layouts, search, year filtering, empty results/reset and disclosure records.
+`python3 scripts/check.py --public --output docs` validates all internal links and anchors, one H1 per page, image alt text, public indexing, unique titles and descriptions, canonical URLs, structured data and sitemap coverage, distinct identifiers and DOIs, complete Scholar source coverage, BibTeX record counts, and exclusion of the raw CV and private review page. Browser checks cover desktop/mobile layouts, search, year filtering, empty results/reset and disclosure records.
 
 ## Google discovery and indexing
 
@@ -42,6 +42,8 @@ The canonical public address is https://enacheba.github.io/academic-website/. Ad
 
 Google reads robots rules only from the host root (`https://enacheba.github.io/robots.txt`). The generated file inside `/academic-website/` does not control host-level crawling or automatically advertise the sitemap to Google. The root currently returns 404, which does not block crawling. Direct sitemap submission is therefore the preferred discovery route.
 
-For HTML-tag verification, retain Google's exact verification tag in the public homepage metadata across future builds. A verification token is site-specific; do not invent one. No Search Console verification or sitemap submission is implied by building or deploying this repository.
+Ownership of this URL-prefix property was verified in Google Search Console on **4 November 2026** using the HTML tag retained in `scripts/seo.py`. Preserve that public verification tag in future builds. The homepage was initially reported as unknown to Google; an indexing request was accepted and added to Google's priority crawl queue on the same date. This confirms the request, not completed indexing.
+
+The 23-page sitemap was submitted on **4 November 2026**. Google's live URL test fetched it successfully with crawling allowed. The separate Sitemaps report initially reported **Couldn't fetch**, so the sitemap was resubmitted after that successful live test. Check the Sitemaps report for successful processing; Google retries failed fetches, and a successful live test does not itself confirm sitemap processing. Keep this dated status separate from the current report.
 
 All public pages serve static HTML, including the full publication catalogue, without requiring JavaScript. Titles and descriptions identify the person and page topic; structured data connects the profile to ORCID, Google Scholar, ResearchGate and GitHub. Keep canonical URLs and sitemap entries aligned. Publish accurate changes without keyword stuffing, invented name variants or arbitrary sitemap modification dates. Indexing and ranking remain Google's decisions and may take days or weeks after submission.
