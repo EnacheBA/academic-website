@@ -17,7 +17,7 @@ PROFILE_URLS = [
 DESCRIPTIONS = {
     'index.html': 'Academic website of Bogdan-Adrian Enache (Bogdan Enache), Associate Professor at POLITEHNICA Bucharest: electrical engineering, research, publications and teaching.',
     'research.html': 'Research projects led by or involving Bogdan-Adrian Enache: battery storage, intelligent measurements, renewable energy, grid resilience and applied data science.',
-    'publications.html': 'Explore Bogdan-Adrian Enache’s journal articles, conference papers, book chapters and preprint, with bibliographic details, DOI links and a downloadable BibTeX catalogue.',
+    'publications.html': 'Explore Bogdan-Adrian Enache’s publications and research outputs, with authors, bibliographic details, DOI links and a downloadable BibTeX catalogue.',
     'teaching.html': 'Bogdan-Adrian Enache’s teaching at POLITEHNICA Bucharest: signal processing, virtual instrumentation, vehicle sensors and automotive electrical and electronic equipment.',
     'about.html': 'About Bogdan-Adrian Enache: Associate Professor at POLITEHNICA Bucharest, IEEE Senior Member, electrical engineer and researcher in measurement, energy and data science.',
     'contact.html': 'Contact Bogdan-Adrian Enache at POLITEHNICA Bucharest for academic collaboration, research and teaching enquiries. Find his email and academic profiles.',

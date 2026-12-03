@@ -47,13 +47,13 @@ def citation(p):
  if p.get('pages'):parts.append('pp. / article '+str(p['pages']))
  return venue+(' · '+' · '.join(parts) if parts else '')
 def pubrow(p,details=True):
- url='https://doi.org/'+p['doi'] if p['doi'] else p['sources'][0]['url']
+ url='https://doi.org/'+p['doi'] if p['doi'] else p.get('url') or p['sources'][0]['url']
  attrs=f'data-search="{e(p["title"]+" "+p["authors"]+" "+p["venue"]+" "+p["doi"],quote=True)}" data-year="{p["year"] or ""}" data-type="{e(p["type"],quote=True)}" data-topic="{e("|".join(p["topics"]),quote=True)}"'
  actions=link(url,'DOI / publisher' if p['doi'] else 'View publication',external=True)
  actions+=' '+link('publications.bib','Full BibTeX catalogue') if not details else ''
  inner=''
  if details:
-  fields=[('Authors',p['authors']),('Publication',p['venue']),('Date',p['date'] or str(p['year'] or 'Not listed')),('Publisher',p.get('publisher')),('Volume',p.get('volume')),('Issue',p.get('issue')),('Pages / article',p.get('pages')),('DOI',p.get('doi'))]
+  fields=[('Authors',p['authors']),('Publication',p['venue']),('Date',p['date'] or str(p['year'] or 'Not listed')),('Publisher',p.get('publisher')),('Volume',p.get('volume')),('Issue',p.get('issue')),('Pages / article',p.get('pages')),('DOI',p.get('doi')),('ISBN',p.get('isbn'))]
   dl=''.join(f'<dt>{e(k)}:</dt><dd>{e(str(v))}</dd>' for k,v in fields if v)
   summary=f'<p>{e(p["summary"])}</p>' if p.get('summary') else ''
   tags=''.join(f'<span class="tag">{e(t)}</span>' for t in p['topics'])
@@ -98,7 +98,7 @@ for p in PROJECTS:
 # Full bibliography with progressive enhancement: records remain readable without JavaScript.
 counts=Counter(p['year'] for p in P if p['year']);maxcount=max(counts.values());chart=''
 for yr in sorted(counts):chart+=f'<div class="bar-wrap"><span class="bar-count">{counts[yr]}</span><div class="bar" style="height:{counts[yr]/maxcount*105:.1f}px" aria-hidden="true"></div><span class="bar-label">{yr}</span></div>'
-body=intro('Publication catalogue','Publications & research outputs',f'{len(P)} research outputs spanning journal articles, conference papers, book chapters and a preprint.',profiles()+'<div class="buttons">'+link('publications.bib','Download BibTeX','button secondary')+link('data/publications.json','Download catalogue data','button secondary')+'</div>')
+body=intro('Publication catalogue','Publications & research outputs',f'{len(P)} research outputs spanning journal articles, conference papers, book chapters, preprints and teaching materials.',profiles()+'<div class="buttons">'+link('publications.bib','Download BibTeX','button secondary')+link('data/publications.json','Download catalogue data','button secondary')+'</div>')
 body+=f'<section class="wrap"><figure style="margin:0"><div class="bar-chart" role="img" aria-label="Catalogue records by year: {e(", ".join(str(y)+": "+str(counts[y]) for y in sorted(counts)))}">{chart}</div><figcaption class="figure-note">Outputs by publication year in this catalogue · Google Scholar: 642 citations, h-index 14, i10-index 23, observed {DATE}.</figcaption></figure>'
 options=lambda vals:'<option value="">All</option>'+''.join(f'<option value="{e(str(v),quote=True)}">{e(str(v))}</option>' for v in vals)
 body+=f'<form class="filters" data-filter-form><label class="search-field">Search publications<input type="search" placeholder="Title, author, journal or DOI" aria-label="Search publications"></label><label>Year<select name="year" aria-label="Filter by year">{options(sorted(counts,reverse=True))}</select></label><label>Type<select name="type" aria-label="Filter by publication type">{options(sorted(set(p["type"] for p in P)))}</select></label><label>Research area<select name="topic" aria-label="Filter by research area">{options(sorted(set(t for p in P for t in p["topics"])))}</select></label></form><div class="filter-count"><span data-result-count role="status" aria-live="polite">{len(P)} of {len(P)} publications</span></div><div class="pub-list">{"".join(pubrow(p) for p in P)}</div><div class="empty" data-empty hidden><h2>No matching publications</h2><p>Try another title, author or filter.</p><button class="button secondary" data-reset>Clear filters</button></div></section>'
@@ -151,8 +151,8 @@ write('cv.html','Academic CV','about',body,bodyclass='cv-page')
 def bibescape(s):return str(s).replace('\\','\\textbackslash{}').replace('&','\\&').replace('%','\\%').replace('_','\\_').replace('#','\\#').replace('{','\\{').replace('}','\\}')
 bib=[]
 for p in P:
- typ={'Journal article':'article','Conference paper':'inproceedings','Book chapter':'incollection','Preprint':'misc'}.get(p['type'],'misc')
- fields={'title':p['title'],'author':re.sub(r'(?:; |, )', ' and ', p['authors']).replace('...', 'others').replace('et al.', 'others'),'year':p['year'],'journal' if typ=='article' else 'booktitle':p['venue'],'volume':p['volume'],'number':p['issue'],'pages':p['pages'],'publisher':p['publisher'],'doi':p['doi'],'url':'https://doi.org/'+p['doi'] if p['doi'] else p['sources'][0]['url']}
+ typ={'Journal article':'article','Conference paper':'inproceedings','Book chapter':'incollection','Book':'book','Teaching material':'manual','Preprint':'misc','Thesis':'phdthesis','Report':'techreport'}.get(p['type'],'misc')
+ fields={'title':p['title'],'author':re.sub(r'(?:; |, )', ' and ', p['authors']).replace('...', 'others').replace('et al.', 'others'),'year':p['year'],'journal' if typ=='article' else 'booktitle':p['venue'],'volume':p['volume'],'number':p['issue'],'pages':p['pages'],'publisher':p['publisher'],'doi':p['doi'],'isbn':p.get('isbn'),'url':'https://doi.org/'+p['doi'] if p['doi'] else p.get('url') or p['sources'][0]['url']}
  bib.append('@'+typ+'{'+p['id']+',\n'+',\n'.join('  '+k+' = {'+bibescape(v)+'}' for k,v in fields.items() if v)+'\n}')
 (OUT/'publications.bib').write_text('\n\n'.join(bib)+'\n')
 if PUBLIC:

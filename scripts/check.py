@@ -82,6 +82,7 @@ assert len(projects)==len({p['id'] for p in projects})
 assert len(pages)==7+len(projects)
 assert not {'sources.html','review.html'} & pages.keys()
 assert not (OUT/'data/supplementary.json').exists()
+assert not list((OUT/'data').glob('orcid-*.json')),'Internal ORCID reconciliation files must not be deployed'
 exported_pubs=json.loads((OUT/'data/publications.json').read_text())
 assert len(exported_pubs)==len(pubs)
 assert all('sources' not in p and 'notes' not in p for p in exported_pubs)

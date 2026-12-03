@@ -1,0 +1,35 @@
+{
+  "matches": {
+    "85964917": "pub-024",
+    "228376692": "pub-037"
+  },
+  "match_notes": {
+    "85964917": "Same 2014 starter-system paper and authors; ORCID appends conference/location to the title. Preserve the curated DOI and title.",
+    "228376692": "English alternate title already attached to pub-037. Preserve its curated publisher DOI rather than adding a second record."
+  },
+  "overrides": {
+    "228376686": {
+      "source_url": "https://www.scientificbulletin.upb.ro/static/pdfs/full824_540621.pdf",
+      "fields": {
+        "title": "A High-Speed Multi-Chemistry and Multi-Battery State-of-Health Screening System for Retired Lithium-Ion Batteries",
+        "authors": "Teodor-Iulian Voicila; Bogdan-Adrian Enache; Mihaela-Viorica Mateescu; George-Calin Seritan",
+        "venue": "U.P.B. Scientific Bulletin, Series C: Electrical Engineering and Computer Science",
+        "volume": "87",
+        "issue": "3",
+        "pages": "419–436",
+        "url": "https://www.scientificbulletin.upb.ro/static/pdfs/full824_540621.pdf"
+      }
+    },
+    "85964910": {
+      "source_url": "https://upb.ro/wp-content/uploads/2020/01/Enache-B-Lista-lucr%C4%83ri.pdf",
+      "fields": {
+        "title": "Interfețe și achiziții de date – Aplicații în LabVIEW",
+        "authors": "Bogdan Enache; Eugen Diaconescu",
+        "type": "Teaching material",
+        "publisher": "Editura Universității din Pitești",
+        "isbn": "978-606-560-304-2",
+        "url": "https://upb.ro/wp-content/uploads/2020/01/Enache-B-Lista-lucr%C4%83ri.pdf"
+      }
+    }
+  }
+}
