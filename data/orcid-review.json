@@ -1,0 +1,33 @@
+{
+  "orcid": "0000-0001-9979-3837",
+  "records": [
+    {
+      "put_codes": [
+        228376693
+      ],
+      "title": "A NEW HYBRID MODEL TO EVALUATE THE LOSS OF LIFE OF POWER TRANSFORMERS",
+      "reason": "Title matches pub-038 but DOI differs"
+    },
+    {
+      "put_codes": [
+        85964905
+      ],
+      "title": "2018 10th International Conference on Electronics, Computers and Artificial Intelligence (ECAI)",
+      "reason": "Incomplete bibliographic metadata: year"
+    },
+    {
+      "put_codes": [
+        85964921
+      ],
+      "title": "2019 11th International Conference on Electronics, Computers and Artificial Intelligence (ECAI) University of Pitesti, ROMANIA, 27 June-29 June 2019",
+      "reason": "Incomplete bibliographic metadata: authors, year"
+    },
+    {
+      "put_codes": [
+        85964916
+      ],
+      "title": "International Symposium on Fundamentals of Electrical Engineering",
+      "reason": "Incomplete bibliographic metadata: year"
+    }
+  ]
+}

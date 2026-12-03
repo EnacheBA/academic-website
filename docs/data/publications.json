@@ -20,6 +20,26 @@
     ]
   },
   {
+    "id": "pub-orcid-235016664",
+    "title": "Artificial Intelligence Approaches to EEG-Based Depression Detection: A Scoping Review",
+    "authors": "Oana-Isabela Știrbu; Șerban-Teodor Nicolescu; Alexandra Nistor; Bogdan-Adrian Enache; George-Călin Serițan; Daniel Iulian Voiculescu",
+    "year": 2026,
+    "date": "2026-11-25",
+    "type": "Journal article",
+    "venue": "Diagnostics",
+    "doi": "10.3390/diagnostics16233978",
+    "publisher": "MDPI AG",
+    "volume": "16",
+    "issue": "23",
+    "pages": "3978",
+    "url": "https://www.mdpi.com/2075-4418/16/23/3978",
+    "topics": [
+      "Sensors, IoT & signal processing",
+      "Education & computing"
+    ],
+    "citations": ""
+  },
+  {
     "id": "pub-056",
     "title": "Deception Detection from Five-Channel Wearable EEG on LieWaves: A Reproducible Baseline for Subject-Dependent and Subject-Independent Evaluation",
     "authors": "Șerban-Teodor Nicolescu; Felix-Constantin Adochiei; Florin-Ciprian Argatu; Bogdan-Adrian Enache; George-Călin Serițan",
@@ -91,6 +111,25 @@
     "topics": [
       "Power systems & resilience"
     ]
+  },
+  {
+    "id": "pub-orcid-228376686",
+    "title": "A High-Speed Multi-Chemistry and Multi-Battery State-of-Health Screening System for Retired Lithium-Ion Batteries",
+    "authors": "Teodor-Iulian Voicila; Bogdan-Adrian Enache; Mihaela-Viorica Mateescu; George-Calin Seritan",
+    "year": 2025,
+    "date": "2025",
+    "type": "Journal article",
+    "venue": "U.P.B. Scientific Bulletin, Series C: Electrical Engineering and Computer Science",
+    "doi": "",
+    "publisher": "",
+    "volume": "87",
+    "issue": "3",
+    "pages": "419–436",
+    "url": "https://www.scientificbulletin.upb.ro/static/pdfs/full824_540621.pdf",
+    "topics": [
+      "Batteries & energy storage"
+    ],
+    "citations": ""
   },
   {
     "id": "pub-082",
@@ -1806,5 +1845,25 @@
     "topics": [
       "Power systems & resilience"
     ]
+  },
+  {
+    "id": "pub-orcid-85964910",
+    "title": "Interfețe și achiziții de date – Aplicații în LabVIEW",
+    "authors": "Bogdan Enache; Eugen Diaconescu",
+    "year": 2012,
+    "date": "2012",
+    "type": "Teaching material",
+    "venue": "",
+    "doi": "",
+    "publisher": "Editura Universității din Pitești",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "url": "https://upb.ro/wp-content/uploads/2020/01/Enache-B-Lista-lucr%C4%83ri.pdf",
+    "isbn": "978-606-560-304-2",
+    "topics": [
+      "Education & computing"
+    ],
+    "citations": ""
   }
 ]

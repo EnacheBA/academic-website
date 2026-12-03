@@ -1,0 +1,251 @@
+{
+  "matches": {
+    "235016664": "pub-orcid-235016664",
+    "205096103": "pub-056",
+    "228376680": "pub-056",
+    "207038015": "pub-055",
+    "228376679": "pub-055",
+    "190388349": "pub-086",
+    "228376681": "pub-086",
+    "183926083": "pub-071",
+    "228376683": "pub-071",
+    "184963629": "pub-044",
+    "228376682": "pub-044",
+    "228376686": "pub-orcid-228376686",
+    "228376684": "pub-084",
+    "228376685": "pub-069",
+    "228376687": "pub-025",
+    "228376689": "pub-087",
+    "228376688": "pub-091",
+    "228376690": "pub-036",
+    "228376691": "pub-046",
+    "228376695": "pub-072",
+    "228376692": "pub-037",
+    "139174992": "pub-026",
+    "228376694": "pub-026",
+    "228376697": "pub-001",
+    "228376696": "pub-015",
+    "228376699": "pub-institutional-1",
+    "228376701": "pub-032",
+    "228376698": "pub-021",
+    "228376703": "pub-033",
+    "228376702": "pub-064",
+    "228376700": "pub-048",
+    "85964924": "pub-028",
+    "228376709": "pub-028",
+    "85964928": "pub-098",
+    "228376706": "pub-098",
+    "228376708": "pub-099",
+    "228376707": "pub-002",
+    "85964922": "pub-016",
+    "228376710": "pub-016",
+    "85964927": "pub-027",
+    "228376705": "pub-027",
+    "228376704": "pub-097",
+    "85964919": "pub-020",
+    "228376716": "pub-020",
+    "228376715": "pub-050",
+    "228376720": "pub-007",
+    "85964900": "pub-017",
+    "228376717": "pub-017",
+    "85964918": "pub-rg-2",
+    "228376711": "pub-rg-2",
+    "85964907": "pub-009",
+    "85964911": "pub-022",
+    "228376719": "pub-022",
+    "85964913": "pub-049",
+    "228376713": "pub-049",
+    "85964914": "pub-014",
+    "228376712": "pub-014",
+    "85964901": "pub-065",
+    "228376714": "pub-065",
+    "85964908": "pub-004",
+    "228376718": "pub-004",
+    "85964912": "pub-051",
+    "228376723": "pub-051",
+    "228376722": "pub-006",
+    "85964915": "pub-006",
+    "85964904": "pub-066",
+    "228376724": "pub-066",
+    "85964903": "pub-013",
+    "228376721": "pub-013",
+    "85964887": "pub-041",
+    "85964902": "pub-008",
+    "228376725": "pub-008",
+    "31429167": "pub-075",
+    "85964898": "pub-075",
+    "228376726": "pub-075",
+    "85964886": "pub-074",
+    "228376727": "pub-074",
+    "31429166": "pub-034",
+    "85964897": "pub-034",
+    "228376730": "pub-034",
+    "31429173": "pub-052",
+    "85964895": "pub-052",
+    "228376731": "pub-052",
+    "85964896": "pub-023",
+    "228376728": "pub-023",
+    "85964885": "pub-003",
+    "228376729": "pub-003",
+    "85964884": "pub-100",
+    "85964889": "pub-030",
+    "85964892": "pub-076",
+    "31429174": "pub-030",
+    "31429175": "pub-076",
+    "228376735": "pub-030",
+    "228376734": "pub-076",
+    "31429176": "pub-053",
+    "85964893": "pub-053",
+    "228376733": "pub-053",
+    "31429165": "pub-042",
+    "85964894": "pub-042",
+    "228376732": "pub-042",
+    "85964920": "pub-067",
+    "31429169": "pub-043",
+    "85964888": "pub-043",
+    "228376738": "pub-043",
+    "31429164": "pub-068",
+    "85964890": "pub-068",
+    "85964899": "pub-068",
+    "31429171": "pub-010",
+    "85964882": "pub-010",
+    "228376736": "pub-010",
+    "31429172": "pub-054",
+    "85964891": "pub-054",
+    "228376739": "pub-054",
+    "31429168": "pub-024",
+    "85964883": "pub-024",
+    "228376737": "pub-024",
+    "85964917": "pub-024",
+    "31429170": "pub-005",
+    "85964881": "pub-005",
+    "228376741": "pub-005",
+    "31429177": "pub-035",
+    "85964880": "pub-035",
+    "228376740": "pub-035",
+    "85964910": "pub-orcid-85964910"
+  },
+  "managed": {
+    "pub-orcid-235016664": {
+      "fields": {
+        "title": "Artificial Intelligence Approaches to EEG-Based Depression Detection: A Scoping Review",
+        "authors": "Oana-Isabela Știrbu; Șerban-Teodor Nicolescu; Alexandra Nistor; Bogdan-Adrian Enache; George-Călin Serițan; Daniel Iulian Voiculescu",
+        "year": 2026,
+        "date": "2026-11-25",
+        "type": "Journal article",
+        "venue": "Diagnostics",
+        "doi": "10.3390/diagnostics16233978",
+        "publisher": "MDPI AG",
+        "volume": "16",
+        "issue": "23",
+        "pages": "3978",
+        "url": "https://www.mdpi.com/2075-4418/16/23/3978",
+        "topics": [
+          "Sensors, IoT & signal processing",
+          "Education & computing"
+        ]
+      },
+      "fingerprint": "92790f732a14fbe9ed1d718516356fc4e07c0c1937f0463ee97b707b9993b172"
+    },
+    "pub-orcid-228376686": {
+      "fields": {
+        "title": "A High-Speed Multi-Chemistry and Multi-Battery State-of-Health Screening System for Retired Lithium-Ion Batteries",
+        "authors": "Teodor-Iulian Voicila; Bogdan-Adrian Enache; Mihaela-Viorica Mateescu; George-Calin Seritan",
+        "year": 2025,
+        "date": "2025",
+        "type": "Journal article",
+        "venue": "U.P.B. Scientific Bulletin, Series C: Electrical Engineering and Computer Science",
+        "doi": "",
+        "publisher": "",
+        "volume": "87",
+        "issue": "3",
+        "pages": "419–436",
+        "url": "https://www.scientificbulletin.upb.ro/static/pdfs/full824_540621.pdf",
+        "topics": [
+          "Batteries & energy storage"
+        ]
+      },
+      "fingerprint": "17e3582bd5a71ed1184ac07c3bb35e96cbce6481d13a3f2260c8a0c2cb9a9c6f"
+    },
+    "pub-orcid-85964910": {
+      "fields": {
+        "title": "Interfețe și achiziții de date – Aplicații în LabVIEW",
+        "authors": "Bogdan Enache; Eugen Diaconescu",
+        "year": 2012,
+        "date": "2012",
+        "type": "Teaching material",
+        "venue": "",
+        "doi": "",
+        "publisher": "Editura Universității din Pitești",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "url": "https://upb.ro/wp-content/uploads/2020/01/Enache-B-Lista-lucr%C4%83ri.pdf",
+        "isbn": "978-606-560-304-2",
+        "topics": [
+          "Education & computing"
+        ]
+      },
+      "fingerprint": "759286ec4c5d4d3de258a9805c3324dd72203167aebc7fa181b6646d00428233"
+    }
+  },
+  "orcid": "0000-0001-9979-3837",
+  "checked_at": "2026-12-03T07:52:15+00:00",
+  "orcid_last_modified": {
+    "value": 1796001168521
+  },
+  "catalogue_records": 102,
+  "last_result": {
+    "added": [
+      {
+        "id": "pub-orcid-235016664",
+        "title": "Artificial Intelligence Approaches to EEG-Based Depression Detection: A Scoping Review"
+      },
+      {
+        "id": "pub-orcid-228376686",
+        "title": "A High-Speed Multi-Chemistry and Multi-Battery State-of-Health Screening System for Retired Lithium-Ion Batteries"
+      },
+      {
+        "id": "pub-orcid-85964910",
+        "title": "Interfețe și achiziții de date – Aplicații în LabVIEW"
+      }
+    ],
+    "updated": [],
+    "matched_groups": 73,
+    "review": [
+      {
+        "put_codes": [
+          228376693
+        ],
+        "title": "A NEW HYBRID MODEL TO EVALUATE THE LOSS OF LIFE OF POWER TRANSFORMERS",
+        "reason": "Title matches pub-038 but DOI differs"
+      },
+      {
+        "put_codes": [
+          85964905
+        ],
+        "title": "2018 10th International Conference on Electronics, Computers and Artificial Intelligence (ECAI)",
+        "reason": "Incomplete bibliographic metadata: year"
+      },
+      {
+        "put_codes": [
+          85964921
+        ],
+        "title": "2019 11th International Conference on Electronics, Computers and Artificial Intelligence (ECAI) University of Pitesti, ROMANIA, 27 June-29 June 2019",
+        "reason": "Incomplete bibliographic metadata: authors, year"
+      },
+      {
+        "put_codes": [
+          85964916
+        ],
+        "title": "International Symposium on Fundamentals of Electrical Engineering",
+        "reason": "Incomplete bibliographic metadata: year"
+      }
+    ],
+    "warnings": [],
+    "checked_at": "2026-12-03T07:52:15+00:00",
+    "orcid": "0000-0001-9979-3837",
+    "orcid_groups": 80,
+    "catalogue_records": 102
+  }
+}
